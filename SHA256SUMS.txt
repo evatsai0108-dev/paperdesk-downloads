@@ -1,1 +1,1 @@
-f5df762c54f0eeb6340ec94b6290e26d3b55af11d1e9d2abef8c09afc09ff375  Paperdesk-1.0.0-beta.6-Windows-x64-Share.zip
+c4c44c75d6f74d18b70135db36b746dea82d34563abec347ffc08078c36634f8  Paperdesk-1.0.0-beta.7-Windows-x64-Share.zip
